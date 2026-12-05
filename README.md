@@ -10,10 +10,14 @@ For the webserver, go to http://rnahub.org
 
 ## Cite
  
-Magnus, M., Gao, W., Dutta, N., Vicens, Q., Rivas, E.  
+Magnus, M.✉, Gao, W., Dutta, N., Vicens, Q.✉, Rivas, E.✉  
 RNAhub - An automated pipeline to search and align RNA homologs with secondary structure assessment  
 Nucleic Acids Research 2025  
 [https://academic.oup.com/nar/article/53/W1/W496/8121641](https://academic.oup.com/nar/article/53/W1/W496/8121641)
+
+RNAhub2 - prefiltering and compression enable scalable structure-based RNA discovery BIORXIV.   
+Kilar, A. M.; Gao, W.; Dutta, N.; Magnus, M.✉; Vicens, Q.✉; Rivas, E.✉.  
+RNAHUB.ORG · BIORXIV · Preprint. 
 
 ## Highlights
 - Launch nhmmer searches (v0–v3) with automatic job-folder management.
