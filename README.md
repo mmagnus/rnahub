@@ -17,7 +17,7 @@ Nucleic Acids Research 2025
 
 RNAhub2 - prefiltering and compression enable scalable structure-based RNA discovery BIORXIV.   
 Kilar, A. M.; Gao, W.; Dutta, N.; Magnus, M.✉; Vicens, Q.✉; Rivas, E.✉.  
-RNAHUB.ORG · BIORXIV · Preprint. 
+BIORXIV · Preprint https://www.biorxiv.org/content/early/2026/11/25/2026.11.24.768864. 
 
 ## Highlights
 - Launch nhmmer searches (v0–v3) with automatic job-folder management.
